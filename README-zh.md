@@ -255,8 +255,8 @@ mcp_client.call_tool("add_text", {
 
 
 ## 进群交流
-![交流群](https://github.com/user-attachments/assets/1c0a9ac4-20fd-4ec2-82ed-a9659aa0f778)
 
+![交流群](https://github.com/user-attachments/assets/78bc6f4a-34e3-4c91-ae55-103493cf63f2)
 
 
 
